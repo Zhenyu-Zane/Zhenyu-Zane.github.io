@@ -51,7 +51,8 @@ strong { color: var(--ink); font-weight: 600; }
 .author-links a, .author-links span { display: inline-flex; align-items: center; gap: 10px; min-height: 36px; color: var(--muted); font-size: 16px; text-decoration: none; }
 .author-links a:hover { color: var(--accent); text-decoration: underline; }
 .author-links i { width: 14px; text-align: center; color: var(--accent); font-size: 16px; }
-.hf-mini { width: 14px; height: 14px; object-fit: contain; filter: grayscale(1); opacity: .75; }
+.author-links .fa-github { color: #000; }
+.hf-mini { width: 14px; height: 14px; object-fit: contain; }
 .page-content { min-width: 0; }
 .home-heading h1 { margin: 0 0 29px; color: var(--ink); font: 400 clamp(42px, 4.6vw, 58px)/1.08 var(--serif); letter-spacing: -2.2px; }
 .home-heading h1 em { color: var(--accent); font-weight: 400; }
